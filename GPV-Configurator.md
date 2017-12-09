@@ -10,7 +10,7 @@ The first version of the GPV Configurator was released to the GPV User Group in 
 
 ##Using the GPV Configurator
 **Download/Install GPV Configurator**
-* Download the most recent version of the GPV Configurator ([here](https://github.com/AppGeo/GPV/tree/master/Configurator)).
+* Download the most recent version of the GPV Configurator ([here](https://github.com/Webcontentor/GPV-1/tree/master/Configurator)).
 * Unzip the file and copy it to a location that meets the following criteria:
     * Has Microsoft Access installed
     * Can access the GPV Configuration database using an OLEDB connection. This could be on the same server as the GPV web application, or the GPV administrator's desktop.
