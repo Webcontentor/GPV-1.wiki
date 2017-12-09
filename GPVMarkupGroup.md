@@ -10,3 +10,4 @@ The GPVMarkupGroup table stores the markup groups created by users.
 * **DateCreated** - The date when this group was created (not null).
 * **DateLastAccessed** - The date when this group was last drawn or edited (not null).
 * **Deleted** - Specifies whether this element has been deleted from the GPV, 1 for yes and 0 or for no (not null).
+* **Details** - The details of this markup group as defined by the user.
