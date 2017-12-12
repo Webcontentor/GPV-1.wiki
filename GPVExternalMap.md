@@ -46,4 +46,4 @@ The following substitution strings are supported:
 See [[GPVSetting]] for details on the **MeasureProjection** setting.
 
 ## Changes
-* `Changed at 5.0` Switched from map projection to measurement projection.
+* `Changed at 5.1` Switched from map projection to measurement projection.

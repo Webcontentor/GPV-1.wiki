@@ -1,4 +1,4 @@
-All settings described here are in the &lt;appSettings&gt; section of the Web.config file except where noted.  As of version 5.0 most GPV instance settings are now in the [[GPVSetting]] table.
+All settings described here are in the &lt;appSettings&gt; section of the Web.config file except where noted.  As of version 5.1 most GPV instance settings are now in the [[GPVSetting]] table.
 
 ### Authentication
 * **FormsAuthenticationMode** - Sets the mode when implementing [database](Database-Authentication) or [certificate](Certificate-Authentication) authentication.  Valid values are "database" and "certificate".  Should be left empty or commented out in other authentication modes.
@@ -16,4 +16,4 @@ All settings described here are in the &lt;appSettings&gt; section of the Web.co
 * **ConfigTablePrefix** - The table prefix used on the configuration tables for this instance of the GPV.  If not set, this defaults to "GPV".  Multiple instances of the GPV can be served from the same database by using multiple sets of configuration tables with different prefixes.
 
 ## Changes
-* `Removed at 5.0` Most of the GPV instance settings.  See the [[GPVSetting]] table.
+* `Removed at 5.1` Most of the GPV instance settings.  See the [[GPVSetting]] table.

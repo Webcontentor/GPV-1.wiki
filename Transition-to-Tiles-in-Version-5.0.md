@@ -1,4 +1,4 @@
-At version 5.0 the GPV now supports tiled image layers.  Tiles draw quickly and provide a continuous map experience for your users.  They can be displayed in combination with features from your dynamic map services.  The tile sets you display can be your own, generated from ArcGIS for Server, or they can come directly from external providers such as Esri, MapBox, MapQuest or OpenStreetMap.
+At version 5.1 the GPV now supports tiled image layers.  Tiles draw quickly and provide a continuous map experience for your users.  They can be displayed in combination with features from your dynamic map services.  The tile sets you display can be your own, generated from ArcGIS for Server, or they can come directly from external providers such as Esri, MapBox, MapQuest or OpenStreetMap.
 
 Your dynamic map services and tiles must fulfill two requirements in order to deploy tiled image layers in the GPV.
 
@@ -59,7 +59,7 @@ When generating tiles in ArcGIS for Server Manager, select _ArcGIS Online / Bing
 
 ### Upgrading an Existing GPV Instance for Tiles
 
-Follow these steps to upgrade an existing GPV instance for displaying tiled image layers.  If you have not done so already, do the steps in [[Upgrading to Version 5.0]] first.
+Follow these steps to upgrade an existing GPV instance for displaying tiled image layers.  If you have not done so already, do the steps in [[Upgrading to Version 5.1]] first.
 
 #### 1. Switch the GPV Configuration to Web Mercator
 
