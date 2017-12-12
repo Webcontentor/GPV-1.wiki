@@ -21,4 +21,4 @@ The _MinNearestDistance_ and _MaxNearestDistance_ values control the search for 
 Deactivating a layer will automatically deactivate all [queries](GPVQuery), [data tabs](GPVDataTab) and [layer functions](GPVLayerFunction) associated with the layer.  It will also deactivate all [proximities](GPVProximity) that are solely dependent on the layer.
 
 ## Changes
-* `Removed at 5.1` **BaseMapID** - The previous base mapping capabilities have been replaced with support for tiled image layers.
+* `Removed at 5.0` **BaseMapID** - The previous base mapping capabilities have been replaced with support for tiled image layers.

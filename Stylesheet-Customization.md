@@ -4,7 +4,7 @@ The exception is the Customize.css file. This file specifies the colors and font
 
 An alternative method is to make a copy of Customize.css and give it a new name such as MontrosePA.css. You can then change any of the parameters in your new organization specific CSS file. Since this new file is not part of the GPV code set, it will not be overwritten during version updates.
 
-`New at 5.1` The CustomStyleSheet entry in the GPVSetting configuration table contains a URL pointing to the modified Customize.CSS file. In the example above, GPVSetting.value where GPVSetting.Setting = 'CustomStyleSheet' would look like this:
+`New at 5.0` The CustomStyleSheet entry in the GPVSetting configuration table contains a URL pointing to the modified Customize.CSS file. In the example above, GPVSetting.value where GPVSetting.Setting = 'CustomStyleSheet' would look like this:
 
 `Styles/MontrosePA.css`
 

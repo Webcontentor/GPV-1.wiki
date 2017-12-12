@@ -36,7 +36,7 @@ Add the following style at the bottom of your customize.css stylesheet
   float: left
 }
 ```
-**Note:** The above example adds the '_float: left_' tag in the customize.css.  This is required in the 5.1 version to keep your header from clobbering the Share, Help, Open Detail icons on the right hand side of the header line.
+**Note:** The above example adds the '_float: left_' tag in the customize.css.  This is required in the 5.0 version to keep your header from clobbering the Share, Help, Open Detail icons on the right hand side of the header line.
 
 Optionally, you can add your image url directly to class by adding the css background property to the first line of your header class. Update the url value with the file name of your header image stored in the Images/Custom folder:
 
