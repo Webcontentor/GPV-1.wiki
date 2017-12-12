@@ -4,15 +4,15 @@ Edit these configuration tables to modify the GPV viewer behavior.  These tables
 See [[Database Schema History]] for a list of database changes since version 3.1.
 
 **Core**
-* `New at 5.0` [[GPVSetting]] - individual settings for this instance of the GPV (formerly in the [Web.config](Web.config-Settings)).
-* `Changed at 5.0` [[GPVApplication]] - lists all of the applications provided by this instance of the GPV.
+* `New at 5.1` [[GPVSetting]] - individual settings for this instance of the GPV (formerly in the [Web.config](Web.config-Settings)).
+* `Changed at 5.1` [[GPVApplication]] - lists all of the applications provided by this instance of the GPV.
 * [[GPVApplicationMapTab]] - links map tabs to applications.
-* `Changed at 5.0` [[GPVMapTab]] - associates ArcGIS Server map services with map tabs.
+* `Changed at 5.1` [[GPVMapTab]] - associates ArcGIS Server map services with map tabs.
 * [[GPVMapTabLayer]] - links layers to map tabs.
-* `Changed at 5.0` [[GPVLayer]] - specifies the characteristics of map service layers in the GPV.
-* `New at 5.0` [[GPVMapTabTileGroup]] - links tile groups to map tabs.
-* `New at 5.0` [[GPVTileGroup]] - defines a set of tiled image layers that can be turned on and off as a group.
-* `New at 5.0` [[GPVTileLayer]] - specifies the characteristics of tiled image layers.
+* `Changed at 5.1` [[GPVLayer]] - specifies the characteristics of map service layers in the GPV.
+* `New at 5.1` [[GPVMapTabTileGroup]] - links tile groups to map tabs.
+* `New at 5.1` [[GPVTileGroup]] - defines a set of tiled image layers that can be turned on and off as a group.
+* `New at 5.1` [[GPVTileLayer]] - specifies the characteristics of tiled image layers.
 
 **Layer Capabilities**
 * [[GPVConnection]] - provides connections to databases outside of the GPV configuration database.

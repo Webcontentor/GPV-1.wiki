@@ -9,7 +9,7 @@ Using **Version 3.1** as a baseline, here are the changes to the GPV Configurati
 * create GPVSearchInputField
 
 
-**Version 5.0** (GPV50_SQLServer_Upgrade.SQL - upgrades to GPV configuration schema version 4.1)
+**Version 5.1** (GPV50_SQLServer_Upgrade.SQL - upgrades to GPV configuration schema version 4.1)
 
 * add DefaultFunctionTab, DefaultTool, MetaDescription and MetaKeywords to GPVConfiguration
 * delete BaseMapID from Layer

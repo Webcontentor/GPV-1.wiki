@@ -1,4 +1,4 @@
-As of version 5.0 projections are now specified using Proj4 syntax.  [Proj4](https://en.wikipedia.org/wiki/PROJ.4) is a widely used open-source programming library for managing map projections.  It defines a compact, single line syntax for specifying a map projection.
+As of version 5.1 projections are now specified using Proj4 syntax.  [Proj4](https://en.wikipedia.org/wiki/PROJ.4) is a widely used open-source programming library for managing map projections.  It defines a compact, single line syntax for specifying a map projection.
 
 The easiest way to get a Proj4 projection string is to look it up in a specialized projection search service.  Two are currently available:
 

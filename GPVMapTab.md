@@ -20,4 +20,4 @@ If your ArcGIS for Server SOAP services are not running on the standard path (ht
 Deactivating a map tab will automatically deactivate any [map layers](GPVLayer) and [tile layers](GPVTileGroup) that are solely dependent upon it.
 
 ## Changes
-* `Removed at 5.0` **BaseMapID**, **ShowBaseMapInLegend** - The previous base mapping capabilities have been replaced with support for tiled image layers.
+* `Removed at 5.1` **BaseMapID**, **ShowBaseMapInLegend** - The previous base mapping capabilities have been replaced with support for tiled image layers.

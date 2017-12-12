@@ -9,11 +9,11 @@ These utilities are meant for web developers and should not be revealed to users
 * **maptab** – The ID of the map tab to activate.  If not specified, this will be set to the DefaultMapTab specified for the application.  If the DefaultMapTab is null, the first map tab will be activated. (Available for use with **MobileViewer**.aspx)
 * **layerson** - A comma-separated list of IDs of layers to turn on in an interactive legend, overriding the default layer visibility settings in the [[GPVMapTabLayer]] table.
 * **layersoff** - A comma-separated list of IDs of layers to turn off in an interactive legend, overriding the default layer visibility settings in the [[GPVMapTabLayer]] table.
-* `New at 5.0` **tileson** - A comma-separated list of IDs of tile groups to turn on in an interactive legend, overriding the default tile group visibility settings in the [[GPVMapTabTileGroup]] table.
-* `New at 5.0` **tilesoff** - A comma-separated list of IDs of tile groups to turn off in an interactive legend, overriding the default tile group visibility settings in the [[GPVMapTabTileGroup]] table.
+* `New at 5.1` **tileson** - A comma-separated list of IDs of tile groups to turn on in an interactive legend, overriding the default tile group visibility settings in the [[GPVMapTabTileGroup]] table.
+* `New at 5.1` **tilesoff** - A comma-separated list of IDs of tile groups to turn off in an interactive legend, overriding the default tile group visibility settings in the [[GPVMapTabTileGroup]] table.
 
 ### Selection
-* `New at 5.0` **search** - The ID of the search to show.  Sets the initial value of the search pulldown list.  Does not provide search criteria nor perform a search.
+* `New at 5.1` **search** - The ID of the search to show.  Sets the initial value of the search pulldown list.  Does not provide search criteria nor perform a search.
 * **action** - The action to perform on the features with the specified IDs.  One of: "select", "findallwithin", "findnearest1", "findnearest2", "findnearest3", "findnearest4" or "findnearest5".  Set the initial value of the action pulldown list.
 * **targetlayer** – The ID of the layer containing target features.  If specified, _maptab_ must also be specified or the application must have a DefaultMapTab.  Sets the initial value of the target layer pulldown list.
 * **targetids** – A comma-separated list of [map IDs](Map-and-Data-IDs) for the target features.  Only valid if _action_ is "select".  If specified, _targetlayer_ must also be specified or the application must have a DefaultTargetLayer defined and _targetparams_ must not be specified.

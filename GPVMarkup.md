@@ -10,3 +10,4 @@ The GPVMarkup table stores the individual elements of markup created by users.
 * **Measured** - Specifies whether measurement text should be drawn with this element, 1 for yes and 0 for no.  If null, defaults to 0 (no).
 * **DateCreated** - The date when this markup element was created (not null).
 * **Deleted** - Specifies whether this element has been deleted from the GPV, 1 for yes and 0 for no (not null).
+* **Details** - The details of this markup group as defined by the user..

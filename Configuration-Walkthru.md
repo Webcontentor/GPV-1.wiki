@@ -163,7 +163,7 @@ The GPV offers 4 different types of interactive functionality for working with l
 *Run CheckConfiguration and RefreshSite.
 *Test the tool by clicking on the To SpreadSheet link on the Selection Tab.
 
-**Setup Legend Tab**
+**Setup Map Tab**
 * Edit the [[GPVApplication]] table for your current application and enter the information for the minimum following fields.
   * FunctionTab = make sure that legend is one of the options entered. These options are comma separated if there is more than one.
 
@@ -181,7 +181,7 @@ If you want all the layers in your base map to appear:
   * ShowBaseMapInLegend = enter a 1 to show all layers in base map in the legend. NOTE: A BaseMapID needs to be set in the [[GPVMapTab]] as well.
 
 * Run CheckConfiguration and RefreshSite.
-* Test the tool by clicking on the Legend Tab.
+* Test the tool by clicking on the Map Tab.
 
 **Setup Location Tab**
 * Create a separate .mxd of a locus map for the area with which you are working and set up a map service for it. This will most likely be your municipality.
@@ -198,8 +198,8 @@ If you want all the layers in your base map to appear:
 * Test the tool by clicking on the Location Tab.
 
 
-**Setup Markup Tab**
-Please note that there are no restrictions on allowing users access to your markup tab or adding markups to your maps. Users are allowed to add markups to whatever maps you make available for markup. If you are interested in limiting access to this tab to your employees only you will have to create two instances of the viewer one with markup for your intranet and one without markup for your internet.
+**Setup Draw Tab**
+Please note that there are no restrictions on allowing users access to your Draw tab or adding markups to your maps. Users are allowed to add markups to whatever maps you make available for markup. If you are interested in limiting access to this tab to your employees only you will have to create two instances of the viewer one with markup for your intranet and one without markup for your internet.
 * Edit the [[GPVMarkupCategory]] table and enter the information for the minimum following fields.
   * CategoryID = can be whatever you want this is for internal tabular use only.
   * DisplayName = enter a name that will appear for this markup category on the GPV Application site.
@@ -210,9 +210,9 @@ Please note that there are no restrictions on allowing users access to your mark
 * Edit the [[GPVApplication]] table for your current application and enter the information or the minimum following fields.
   * FunctionTab = make sure that markup is one of the options entered. These options are comma separated if there is more than one.
 * Run CheckConfiguration and RefreshSite.
-* Test the tool by clicking on the Markup Tab and adding a markup to the site.
-* To access the data input by the Markup tab replace the CheckConfiguration in the URL with DownloadMarkup to extract markup information. 
-NOTE: Markup Tab information is stored in a few different GPV tables. For more information on these tables see the Data Tables section of the [[Database Schema]] page.
+* Test the tool by clicking on the Draw Tab and adding a markup to the site.
+* To access the data input by the Draw tab replace the CheckConfiguration in the URL with DownloadMarkup to extract markup information. 
+NOTE: Draw Tab information is stored in a few different GPV tables. For more information on these tables see the Data Tables section of the [[Database Schema]] page.
 
 
 **Setting Up Zones**
